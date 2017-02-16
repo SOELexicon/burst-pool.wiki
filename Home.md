@@ -2,7 +2,7 @@ Welcome to the burst-pool wiki!
 
 Ghost-Block and Current Upkeep and Support Credits
 
-[Burst] BURST-GAJL-VWKN-2XPB-H39R9 [Bitcoin] 1EWqGpP96Jx2gnD4UQBEoMrdpJPmLpdKJH
+[Burst] BURST-ZPPL-BV2U-VVZN-8DJX7 [Bitcoin] 1EWqGpP96Jx2gnD4UQBEoMrdpJPmLpdKJH
 
 
 Original Author Credits
